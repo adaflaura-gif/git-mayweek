@@ -1,1 +1,2 @@
 Git is a version control system used to track code changes.
+Git helps Devops engineers collaborate and manage project history.
